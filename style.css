@@ -1,0 +1,161 @@
+body {
+margin: 0;
+font-family: Roboto, sans-serif;
+background-color: #F5F5DC;
+color: #333;
+}
+
+/* Header */
+
+header {
+text-align: center;
+background: #8B4513;
+color: white;
+padding: 20px;
+}
+
+.subtitle {
+animation: fade 3s ease-in-out;
+}
+
+/* Navigation */
+
+nav a {
+margin: 10px;
+text-decoration: none;
+color: #DAA520;
+font-weight: bold;
+transition: 0.3s;
+}
+
+nav a:hover {
+color: white;
+}
+
+/* Intro */
+
+.intro {
+padding: 30px;
+text-align: center;
+}
+
+/* Featured */
+
+.featured-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+padding: 20px;
+}
+
+.card {
+background: white;
+border-radius: 10px;
+overflow: hidden;
+transition: transform 0.4s;
+}
+
+.card:hover {
+transform: scale(1.05);
+}
+
+.card img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+}
+
+.card h3 {
+font-family: "Noto Serif", serif;
+padding: 10px;
+}
+/* submit header */
+.submit{
+    text-align: center;
+    font-size: 50px;
+}
+
+/* Gallery */
+
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+padding: 20px;
+}
+
+/* City of the Day */
+
+.city-day {
+padding: 40px;
+}
+
+.city-box {
+display: flex;
+gap: 20px;
+background: #DAA520;
+padding: 20px;
+border-radius: 15px;
+transition: 0.4s;
+}
+
+.city-box:hover {
+background: #8B4513;
+color: white;
+}
+
+.city-box img {
+width: 300px;
+border-radius: 10px;
+}
+
+/* Form */
+
+form {
+display: flex;
+flex-direction: column;
+max-width: 400px;
+margin: auto;
+gap: 15px;
+}
+
+input, textarea {
+padding: 10px;
+border: 2px solid #8B4513;
+border-radius: 5px;
+transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+border-color: #DAA520;
+}
+
+button {
+background: #8B4513;
+color: white;
+padding: 10px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background: #DAA520;
+}
+
+/* Footer */
+
+footer {
+text-align: center;
+padding: 15px;
+background: #8B4513;
+color: white;
+}
+
+/* Animation */
+
+@keyframes fade {
+from { opacity: 0; }
+to { opacity: 1; }
+}
